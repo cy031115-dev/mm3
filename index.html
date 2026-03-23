@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人简历</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+            color: #333;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 5px solid white;
+            margin: 0 auto 20px;
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 60px;
+            font-weight: bold;
+        }
+
+        .name {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            font-weight: 300;
+        }
+
+        .title {
+            font-size: 1.2em;
+            opacity: 0.9;
+            margin-bottom: 20px;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            font-size: 0.9em;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .content {
+            padding: 40px;
+        }
+
+        .section {
+            margin-bottom: 40px;
+        }
+
+        .section-title {
+            font-size: 1.8em;
+            color: #667eea;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #667eea;
+            font-weight: 500;
+        }
+
+        .info-item {
+            margin-bottom: 20px;
+            padding: 15px;
+            background: #f8f9fa;
+            border-radius: 10px;
+            border-left: 4px solid #667eea;
+        }
+
+        .info-title {
+            font-weight: bold;
+            color: #667eea;
+            margin-bottom: 5px;
+            font-size: 1.1em;
+        }
+
+        .info-subtitle {
+            color: #764ba2;
+            font-size: 0.9em;
+            margin-bottom: 8px;
+        }
+
+        .info-description {
+            color: #555;
+            line-height: 1.6;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+        }
+
+        .skill-item {
+            padding: 15px;
+            background: #f8f9fa;
+            border-radius: 10px;
+            text-align: center;
+            border: 2px solid #e9ecef;
+            transition: all 0.3s ease;
+        }
+
+        .skill-item:hover {
+            border-color: #667eea;
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.3);
+        }
+
+        .skill-name {
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 8px;
+        }
+
+        .skill-level {
+            height: 8px;
+            background: #e9ecef;
+            border-radius: 4px;
+            overflow: hidden;
+        }
+
+        .skill-bar {
+            height: 100%;
+            background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+            border-radius: 4px;
+        }
+
+        @media (max-width: 768px) {
+            .content {
+                padding: 20px;
+            }
+
+            .name {
+                font-size: 2em;
+            }
+
+            .section-title {
+                font-size: 1.5em;
+            }
+
+            .skills-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="profile-img">我</div>
+            <h1 class="name">张三</h1>
+            <p class="title">全栈开发工程师</p>
+            <div class="contact-info">
+                <div class="contact-item">📧 zhangsan@email.com</div>
+                <div class="contact-item">📱 138-0000-0000</div>
+                <div class="contact-item">📍 北京市</div>
+                <div class="contact-item">🔗 github.com/zhangsan</div>
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="section">
+                <h2 class="section-title">个人简介</h2>
+                <div class="info-item">
+                    <p class="info-description">
+                        热爱编程的全栈开发工程师，拥有5年以上的软件开发经验。擅长使用现代化的技术栈构建高质量的Web应用程序。
+                        对新技术充满热情，具有良好的团队协作能力和问题解决能力。致力于编写清晰、可维护的代码，
+                        并不断学习提升自己的技术水平。
+                    </p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">工作经历</h2>
+                <div class="info-item">
+                    <div class="info-title">高级全栈工程师</div>
+                    <div class="info-subtitle">ABC科技有限公司 | 2020.06 - 至今</div>
+                    <p class="info-description">
+                        • 负责公司核心产品的前后端开发和维护<br>
+                        • 参与系统架构设计，优化性能提升40%<br>
+                        • 带领5人团队完成多个重要项目交付<br>
+                        • 建立代码审查流程，提高代码质量
+                    </p>
+                </div>
+                <div class="info-item">
+                    <div class="info-title">全栈开发工程师</div>
+                    <div class="info-subtitle">XYZ互联网公司 | 2018.03 - 2020.05</div>
+                    <p class="info-description">
+                        • 开发和维护多个企业级Web应用<br>
+                        • 参与需求分析和技术方案设计<br>
+                        • 优化数据库查询，提升系统响应速度<br>
+                        • 编写技术文档，进行知识分享
+                    </p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">教育背景</h2>
+                <div class="info-item">
+                    <div class="info-title">计算机科学与技术 - 本科</div>
+                    <div class="info-subtitle">北京某某大学 | 2014.09 - 2018.06</div>
+                    <p class="info-description">
+                        主修课程：数据结构、算法设计、数据库原理、计算机网络、操作系统等
+                    </p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">专业技能</h2>
+                <div class="skills-grid">
+                    <div class="skill-item">
+                        <div class="skill-name">JavaScript/TypeScript</div>
+                        <div class="skill-level">
+                            <div class="skill-bar" style="width: 90%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">React/Vue.js</div>
+                        <div class="skill-level">
+                            <div class="skill-bar" style="width: 85%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">Node.js/Express</div>
+                        <div class="skill-level">
+                            <div class="skill-bar" style="width: 80%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">Python/Django</div>
+                        <div class="skill-level">
+                            <div class="skill-bar" style="width: 75%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">MySQL/MongoDB</div>
+                        <div class="skill-level">
+                            <div class="skill-bar" style="width: 85%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">Docker/Kubernetes</div>
+                        <div class="skill-level">
+                            <div class="skill-bar" style="width: 70%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
